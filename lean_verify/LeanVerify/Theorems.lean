@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms golem_clay_assembler_reentrancy_blocked
+#print axioms golem_clay_assembler_underpaid_rejected
+#print axioms golem_clay_assembler_zero_owner_rejected
+#print axioms golem_clay_assembler_mint_preserves_cap
+#print axioms golem_clay_assembler_mint_conserves_supply_diff
+end LeanVerify
